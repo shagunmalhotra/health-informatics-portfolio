@@ -16,4 +16,4 @@ Selected work from my Master of Health Informatics at the University of Toronto.
 
 <a href="clinic-visit-bpmn/"><img src="assets/card-clinic-visit-workflow.svg" width="760" alt="Clinic Visit Workflow: Process modelling in BPMN"></a>
 
-All scenarios are course case studies. No real patient data is included. Group projects credit my teammates and note my role.
+All scenarios are course case studies. No real patient data is included. 
