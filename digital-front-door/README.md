@@ -5,7 +5,6 @@
 
 
 **Program:** Master of Health Informatics, University of Toronto · Year 1, Fall 2026  
-**Team:** Ermina Asad, Tia Golding, Shagun Malhotra, Ackshaya Srithas, Stephen Wong  
 **My role:** Subject-matter expert for the AI chatbot and EMR integration.
 
 <picture>
