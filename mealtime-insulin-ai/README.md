@@ -4,8 +4,7 @@
 </picture>
 
 
-**Program:** Master of Health Informatics, University of Toronto · Year 1, Fall 2026  
-**Team:** Oseaga, Sarah, Luckshana, Zoe and Shagun Malhotra  
+**Program:** Master of Health Informatics, University of Toronto · Year 1, Fall 2026    
 **My individual work:** the stock-and-flow model and systems analysis below.
 
 <picture>
